@@ -123,6 +123,6 @@ http://localhost:8501
 
 ## 👩‍💻 Author
 
-Janvi M Shetty
-Jyothi M 
-Epari Diya Jasmine
+- Janvi M Shetty  
+- Jyothi M   
+- Epari Diya Jasmine
